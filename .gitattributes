@@ -1,0 +1,2 @@
+*.brushset filter=lfs diff=lfs merge=lfs -text
+*.brush filter=lfs diff=lfs merge=lfs -text
